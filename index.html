@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Clínica Veterinaria Pro Vida</title>
+  <meta name="description" content="Pro Vida - Cuidamos con amor y experiencia a tus mascotas.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/logo.svg">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">
+        <img src="images/logo.svg" alt="Pro Vida logo" class="logo">
+        <span class="brand-text">Pro Vida</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#home">Inicio</a>
+        <a href="#services">Servicios</a>
+        <a href="#team">Nuestro equipo</a>
+        <a href="#gallery">Galería</a>
+        <a href="#contact">Contacto</a>
+      </nav>
+      <button id="menuToggle" class="menu-toggle" aria-label="Abrir menú">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>Clínica Veterinaria <span>Pro Vida</span></h1>
+          <p>Atención integral para tus mascotas con un equipo profesional y cálido. Citas, emergencias y cuidado preventivo.</p>
+          <div class="hero-ctas">
+            <a href="#contact" class="btn btn-primary">Pedir cita</a>
+            <a href="#services" class="btn btn-outline">Ver servicios</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="images/hero.svg" alt="Mascota feliz en clínica Pro Vida">
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section services">
+      <div class="container">
+        <h2>Servicios veterinarios</h2>
+        <p class="lead">Ofrecemos atención médica, cirugías, vacunación, desparasitación, estética y más.</p>
+        <div class="cards">
+          <article class="card">
+            <img src="images/service1.svg" alt="Consulta">
+            <h3>Consulta general</h3>
+            <p>Evaluaciones, diagnósticos y planes de salud personalizados.</p>
+          </article>
+          <article class="card">
+            <img src="images/service2.svg" alt="Cirugía">
+            <h3>Cirugía y hospitalización</h3>
+            <p>Procedimientos seguros y recuperación con monitoreo profesional.</p>
+          </article>
+          <article class="card">
+            <img src="images/service3.svg" alt="Vacunación">
+            <h3>Vacunación y prevención</h3>
+            <p>Planes de vacunación y control de parásitos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team -->
+    <section id="team" class="section team">
+      <div class="container">
+        <h2>Nuestro equipo</h2>
+        <p class="lead">Veterinarios y auxiliares comprometidos con el bienestar animal.</p>
+        <div class="team-grid">
+          <figure class="team-member">
+            <img src="images/team1.svg" alt="Dr. Veterinario">
+            <figcaption>
+              <strong>Dr. Juan Pérez</strong>
+              <span>Veterinario - Gerente</span>
+            </figcaption>
+          </figure>
+          <figure class="team-member">
+            <img src="images/team2.svg" alt="Dra. Veterinaria">
+            <figcaption>
+              <strong>Dra. Laura Gómez</strong>
+              <span>Cirugía y cuidados intensivos</span>
+            </figcaption>
+          </figure>
+          <figure class="team-member">
+            <img src="images/team3.svg" alt="Auxiliar">
+            <figcaption>
+              <strong>María López</strong>
+              <span>Auxiliar veterinario</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="section gallery">
+      <div class="container">
+        <h2>Galería - Mascotas felices</h2>
+        <div class="gallery-grid">
+          <img src="images/gallery1.svg" alt="Mascota 1">
+          <img src="images/gallery2.svg" alt="Mascota 2">
+          <img src="images/gallery3.svg" alt="Mascota 3">
+          <img src="images/gallery4.svg" alt="Mascota 4">
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+      <div class="container contact-grid">
+        <div class="contact-card">
+          <h2>Contáctanos</h2>
+          <p class="lead">Agenda una cita o consúltanos por WhatsApp.</p>
+          <form id="contactForm" class="form">
+            <label>Nombre</label>
+            <input type="text" name="name" required placeholder="Tu nombre">
+            <label>Teléfono o WhatsApp</label>
+            <input type="tel" name="phone" required placeholder="+57 3xx xxx xxxx">
+            <label>Mensaje</label>
+            <textarea name="message" rows="4" required placeholder="¿En qué te podemos ayudar?"></textarea>
+            <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+          </form>
+          <div class="contact-info">
+            <p><strong>Tel:</strong> <a href="tel:+571234567890">+57 1 234 567 890</a></p>
+            <p><strong>WhatsApp:</strong> <a href="https://wa.me/573001234567" target="_blank" rel="noopener">Enviar WhatsApp</a></p>
+            <p><strong>Dirección:</strong> Calle Ejemplo 123, Ciudad</p>
+            <p><strong>Horarios:</strong> Lun - Vie 8:00 - 18:00</p>
+          </div>
+        </div>
+        <div class="map-card">
+          <h3>Ubicación</h3>
+          <div class="map-responsive">
+            <!-- Replace the src below with your clinic's Google Maps embed URL -->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.1234567890123!2d-74.0817!3d4.60971!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f99...!2sBogot%C3%A1!5e0!3m2!1ses!2sco!4v0000000000" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+          <div class="socials">
+            <a href="#" aria-label="Facebook">Facebook</a>
+            <a href="#" aria-label="Instagram">Instagram</a>
+            <a href="#" aria-label="YouTube">YouTube</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Clínica Veterinaria Pro Vida — Todos los derechos reservados.</p>
+      <p class="small">Diseño clásico y cálido · Hecho con ❤️</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
